@@ -1,36 +1,171 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FrameAxis
 
-## Getting Started
+<p align="center">
+  <a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitlegacy.co/api/badge/shield?name=Status&color=2ea44f&style=for-the-badge&logo=githubactions&logoColor=white" alt="Status" />
+  </a>
+  <a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitlegacy.co/api/badge/shield?name=Build&color=34d058&style=for-the-badge&logo=checkrun&logoColor=white" alt="Build Status" />
+  </a>
+  <a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitlegacy.co/api/badge/shield?name=PRs&color=2088ff&style=for-the-badge&logo=gitpullrequest&logoColor=white" alt="PRs Welcome" />
+  </a>
+  <a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitlegacy.co/api/badge/shield?name=Open%20Source&color=orange&style=for-the-badge" alt="Open Source" />
+  </a>
+  <a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitlegacy.co/api/badge/shield?name=License&color=blue&style=for-the-badge" alt="License" />
+  </a>
+  <a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitlegacy.co/api/badge/shield?name=Pull%20Shark%20%F0%9F%A6%88&color=0969da&style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
+  </a>
+  <a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitlegacy.co/api/badge/shield?name=GitLegacy&color=000000&style=for-the-badge&logo=github&logoColor=white" alt="GitLegacy" />
+  </a>
+</p>
 
-First, run the development server:
+A modern, high-performance web application designed for creative agencies, video production teams, and digital showcases. Built with **Next.js 16**, **React 19**, **Tailwind CSS v4**, and **Framer Motion**.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛡️ Tech Stack & Ecosystem Badges
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Core Frameworks & Runtime
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Next.js&color=000000&style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=React&color=61DAFB&style=for-the-badge&logo=react&logoColor=black" alt="React" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=TypeScript&color=3178C6&style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Node.js&color=339933&style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+</a>
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Styling & UI Components
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Tailwind%20CSS&color=06B6D4&style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Radix%20UI&color=161618&style=for-the-badge&logo=radixui&logoColor=white" alt="Radix UI" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Lucide%20Icons&color=F56565&style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide Icons" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=HTML5&color=E34F26&style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=CSS3&color=1572B6&style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</a>
 
-## Learn More
+### Animation & Motion
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Framer%20Motion&color=0055FF&style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=GSAP&color=88CE02&style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
+</a>
 
-To learn more about Next.js, take a look at the following resources:
+### Form Validation & State
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=React%20Hook%20Form&color=EC5990&style=for-the-badge&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Zod&color=3E67B1&style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+</a>
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Code Quality & Infrastructure
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=ESLint&color=4B32C3&style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=PostCSS&color=DD3A0A&style=for-the-badge&logo=postcss&logoColor=white" alt="PostCSS" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Vercel&color=000000&style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Git&color=F05032&style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=GitHub&color=181717&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=npm&color=CB3837&style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+</a>
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🚀 Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Modern UI & Animations**: Smooth interactions powered by Framer Motion and GSAP.
+- **Responsive Design**: Clean, responsive layouts optimized for all device sizes.
+- **Component Architecture**: Modular UI components built with Radix UI and Tailwind CSS.
+- **Performance & SEO**: Built on Next.js App Router for optimal page loading and SEO metadata.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🏁 Getting Started
+
+### Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/) (v18 or higher) and `npm` installed.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Sukhman369/frameaxis.git
+   cd frameaxis
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 🤝 Contributing
+
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Contributions&color=34d058&style=for-the-badge&logo=github" alt="Contributions Welcome" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=First%20Timers&color=7B1FA2&style=for-the-badge" alt="First Timers Friendly" />
+</a>
+<a href="https://gitlegacy.co/tools/badges" target="_blank" rel="noopener noreferrer">
+  <img src="https://gitlegacy.co/api/badge/shield?name=Pull%20Shark%20%F0%9F%A6%88&color=0969da&style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
+</a>
+
+Contributions are warmly welcomed! If you'd like to contribute:
+
+1. **Fork** the repository.
+2. Create your feature branch (`git checkout -b feature/your-feature-name`).
+3. Commit your changes (`git commit -m 'Add some feature'`).
+4. Push to your branch (`git push origin feature/your-feature-name`).
+5. Open a **Pull Request** detailing your changes.
+
+Please make sure your code passes linting (`npm run lint`) before creating a pull request.
+
+---
+
+## 🛠️ Tooling & Acknowledgments
+
+- Badges & Shields generated using [GitLegacy Badge Studio](https://gitlegacy.co/tools/badges).
+
+---
+
+## 📄 License
+
+This project is open-source and available under the [MIT License](LICENSE).
