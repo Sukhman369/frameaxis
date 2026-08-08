@@ -46,3 +46,22 @@ next-env.d.ts
 graphify-out/.*
 graphify-out/cache/
 graphify-out
+.graphifyignore
+
+# AI & Agent files
+.agent/
+.agents/
+AGENTS.md
+CLAUDE.md
+.claude/
+.gemini/
+.brain/
+.cursor/
+.cursorrules
+.cline/
+.clinerules
+.roo/
+.roomodes
+.windsurf/
+.windsurfrules
+
